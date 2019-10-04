@@ -18,6 +18,8 @@ $ clip < ~/.ssh/id_rsa.pub
 
 ## Change a remote's URL
 $ git remote -v
+
 $ git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
+
 $ git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
 
