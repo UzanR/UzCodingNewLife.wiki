@@ -23,5 +23,4 @@ $ git remote -v
 
 $ git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
 
-$ git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
 
