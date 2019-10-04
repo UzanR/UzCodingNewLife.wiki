@@ -5,7 +5,9 @@ $ ssh-keygen -t rsa -b 4096 -C "chienbkr89@gmail.com"
 ## Add SSH key to ssh-agent
 ### Open Powershell
 Set-Service ssh-agent -StartupType Manual
+
 $ sc config ssh-agent start=auto
+
 $ sc start ssh-agent
 ### Add SSH private key to the ssh-agent
 $ ssh-add ~./.ssh/id_rsa
