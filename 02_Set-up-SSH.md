@@ -25,8 +25,10 @@ $ git remote set-url origin https://hostname/USERNAME/REPOSITORY.git
 
 ## Change config file
 ~/.ssh/config  
+<pre>
 Host github  
   HostName github.com  
   IdentityFile ~/.ssh/id_rsa  
   User git  
+</pre>
 
