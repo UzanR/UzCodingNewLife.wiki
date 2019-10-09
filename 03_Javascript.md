@@ -13,3 +13,12 @@
     1, 2
 </pre>
 
+# RegExp
+## test()
+<pre>
+    var str = "purpose jiki system";
+    var pattr = new RegExp("p");
+    var res = pattr.test(str);
+
+    // True
+</pre>
