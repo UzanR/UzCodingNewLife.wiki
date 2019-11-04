@@ -22,3 +22,25 @@ shorten
 <pre>
 arr[i],arr[i+1] = arr[i+1],arr[i]
 </pre>
+
+## String
+### str.strip() - Remove leading and ending space
+<pre>
+str = ' hello uzanr'
+str.strip()
+>>> 'hello uzanr'
+</pre>
+
+### str.replace() - Remove all space
+<pre>
+str = ' hello uzanr'
+str.replace(' ','')
+>>> 'hellpuzanr'
+</pre>
+
+### str.split() - Remove deplicated spaces
+<pre>
+str = 'hello  uzanr'
+" ".join(str.split())
+>>> 'hello uzanr'
+</pre>
