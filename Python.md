@@ -51,3 +51,12 @@ str = 'This is an example feedback'
 textwrap.wrap(feedback, size, break_long_words=False)
 >>> ["This is","an","example","feedback"]
 </pre?
+
+## str.maketrans
+<pre>
+key = "zabcdefghijklmnopqrstuvwxy"
+password = "iamthebest"
+table = str.maketrans("abcdefghijklmnopqrstuvwxyz", key)
+return password.translate(table)
+>>> "hzlsgdadrs"
+</pre>
