@@ -44,3 +44,10 @@ str = 'hello  uzanr'
 " ".join(str.split())
 >>> 'hello uzanr'
 </pre>
+
+### textwrap - split string with maxlength
+<pre>
+str = 'This is an example feedback'
+textwrap.wrap(feedback, size, break_long_words=False)
+>>> ["This is","an","example","feedback"]
+</pre?
