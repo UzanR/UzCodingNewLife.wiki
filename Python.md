@@ -63,8 +63,14 @@ return password.translate(table)
 
 ## Number Formatting - "FORMAT".format(number)
 <pre>
-|   Number   |   Format   |   Output   |   Description
-|3.1415926   | {:.2f}     |            |
-|
-|
+|Number      |Format     |Output   |Description                |
+|------------|-----------|---------|-----------                |
+|3.1415926   |           |         |                           |
+|3.1415926   |           |         |                           |
+|-1          |           |         |                           |
+|2.71828     |           |         |                           |
+|5           |           |         |                           |
+|5           |           |         |                           |
+|5           |           |         |                           |
+|5           |           |         |                           |
 </pre>
