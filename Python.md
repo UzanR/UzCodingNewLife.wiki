@@ -50,7 +50,7 @@ str = 'hello  uzanr'
 str = 'This is an example feedback'
 textwrap.wrap(feedback, size, break_long_words=False)
 >>> ["This is","an","example","feedback"]
-</pre?
+</pre>
 
 ## str.maketrans
 <pre>
@@ -60,3 +60,9 @@ table = str.maketrans("abcdefghijklmnopqrstuvwxyz", key)
 return password.translate(table)
 >>> "hzlsgdadrs"
 </pre>
+
+## Number Formatting - "FORMAT".format(number)
+|   Number   |   Format   |   Output   |   Description
+|3.1415926   | {:.2f}     |            |
+|
+|
