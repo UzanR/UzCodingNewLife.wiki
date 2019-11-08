@@ -62,7 +62,9 @@ return password.translate(table)
 </pre>
 
 ## Number Formatting - "FORMAT".format(number)
+<pre>
 |   Number   |   Format   |   Output   |   Description
 |3.1415926   | {:.2f}     |            |
 |
 |
+</pre>
