@@ -63,14 +63,39 @@ return password.translate(table)
 
 ## Number Formatting - "FORMAT".format(number)
 <pre>
-|Number      |Format     |Output   |Description                |
-|------------|-----------|---------|-----------                |
-|3.1415926   |           |         |                           |
-|3.1415926   |           |         |                           |
-|-1          |           |         |                           |
-|2.71828     |           |         |                           |
-|5           |           |         |                           |
-|5           |           |         |                           |
-|5           |           |         |                           |
-|5           |           |         |                           |
+|Number      |Format     |Output     |Description                                   |
+|------------|-----------|-----------|----------------------------------------------|
+|3.1415926   |{:.2f}     |3.14       |2 decimal places                              |
+|3.1415926   |{:+.2f}	 |+3.14      |2 decimal places with sign                    |
+|-1          |{:+.2f}    |-1.00      |2 decimal places with sign                    |
+|2.71828     |{:.0f}	 |3          |No decimal places                             |
+|5           |{:0>2d}    |05         |Pad number with zeros (left padding, width 2) |
+|5           |{:x<4d}	 |5xxx       |Pad number with x’s (right padding, width 4)  |
+|10          |{:x<4d}	 |10xx       |Pad number with x’s (right padding, width 4)  |
+|1000000     |{:,}	 |1,000,000  |Number format with comma separator            |
+|0.25	     |{:.2%}	 |25%        |Format percentage                             |
+|1000000000  |{:.2e}	 |1.00e+09   |Exponent notation                             |
+|13          |{:10d}	 |       13  |Right aligned (default, width 10)             |
+|13          |{:<10d}	 |13         |Left aligned (width 10)                       |
+|13          |{:^10d}	 |    13     |Center aligned (width 10)                     |
+</pre>
+
+## String Format
+### Multiple argument
+<pre>
+s1 = "{0} is better than {1}".format("python","php")
+>>> python is better than php
+</pre>
+
+### Name argument
+<pre>
+s1 = "{user} uses {lang}".format(user="UzanR", lang="Python")
+>>> UzanR uses Python
+</pre>
+
+### User format as function
+<pre>
+myf = "My language is {lang}".format
+myf(lang="python")
+>>> My language is python
 </pre>
