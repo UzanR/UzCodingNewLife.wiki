@@ -16,3 +16,20 @@ left join order B
 on A.customer_id = B.customer_id
 where order_id is null;
 </pre>
+
+# Order by to sort data using a custom list
+<pre>
+SELECT 
+    orderNumber, 
+    status
+FROM
+    orders
+ORDER BY 
+    FIELD(status,
+        'In Process',
+        'On Hold',
+        'Cancelled',
+        'Resolved',
+        'Disputed',
+        'Shipped');
+</pre>
