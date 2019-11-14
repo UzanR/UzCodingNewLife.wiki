@@ -99,3 +99,20 @@ myf = "My language is {lang}".format
 myf(lang="python")
 >>> My language is python
 </pre>
+
+## List
+### Append item to list
+<pre>
+a = [1,2,3]
+b = [4,5]
+c = a.append(b)
+>>> [1, 2, 3, [4, 5]]
+</pre>
+
+### Extend a list
+<pre>
+a = [1,2,3]
+b = [4,5]
+c = a.extend(b)
+>>> [1, 2, 3, 4, 5]
+</pre>
