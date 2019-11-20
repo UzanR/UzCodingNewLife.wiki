@@ -33,3 +33,17 @@ ORDER BY
         'Disputed',
         'Shipped');
 </pre>
+
+# Correlated Subqueries
+A correlated subquery has a join between the subquery and the query that contains it.
+## Usage
+### Find the highest paid employee in each department
+<pre>
+select *
+from employees e1
+where e1.salary = (
+      select max(salary) 
+      from employees e2
+      where e1.department_id = e2.department_id
+);
+</pre>
