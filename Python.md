@@ -116,3 +116,13 @@ b = [4,5]
 c = a.extend(b)
 >>> [1, 2, 3, 4, 5]
 </pre>
+
+## Array
+### odd element, even element
+<pre>
+arr = [1,2,3,4,5,6]
+arr[0::2]
+>>> [1,3,5]
+arr[1::2]
+>>> [2,4,6]
+</pre>
