@@ -126,3 +126,21 @@ arr[0::2]
 arr[1::2]
 >>> [2,4,6]
 </pre>
+<pre>
+-- normal way
+count = 0
+for i in L:
+    if count%2 == 0:
+        odd.append(i)
+    else:
+        even.append(i)
+    count += 1
+</pre>
+<pre>
+-- using emumerate
+for count, i in emuerate(L):
+    if count%2 == 0:
+        odd.append(i)
+    else:
+        even.append(i)
+</pre>
