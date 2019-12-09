@@ -17,8 +17,13 @@ class UzComponent extends React.Component {
 };
 </pre>
 
-Call Component
+### Call Component
 <pre>
     <UzComponent />
+</pre>
+
+### Render Component
+<pre>
+ReactDOM.render(<ComponentToRender />, targetNode)
 </pre>
 
