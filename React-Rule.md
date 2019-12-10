@@ -1,3 +1,5 @@
+
+***
 ### Attribute rule
 1. class -> className
 2. onclick -> onClick
@@ -41,3 +43,4 @@ class UzComponent extends React.Component {
 ReactDOM.render(<ComponentToRender />, targetNode)
 </pre>
 
+`gggggggggggg`
