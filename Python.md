@@ -144,3 +144,8 @@ for count, i in emuerate(L):
     else:
         even.append(i)
 </pre>
+
+### Multi-dimension array
+<pre>
+a = [[i*j for j in range(1,n+1)] for i in range(1,n+1)]
+</pre>
