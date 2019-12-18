@@ -163,18 +163,21 @@ zipped = zip(numbers, letters)
 <pre>
 print("list(zip)")
 print(list(zipped))
+>>> [(1,"a"), (2,"b"), (3,"c")]
 </pre>
 
 ### Convert to dict
 <pre>
 print("dict(zip(arr1, arr2))")
 print(dict(zip(numbers, letters)))
+>>> {1:"a", 2:"b", 3:"c"}
 </pre>
 
 ### Convert to set
 <pre>
 print("set(zip(arr1, arr2))")
 print(set(zip(numbers, letters)))
+>>> {(1,"a"), (2,"b"), (3,"c")}
 </pre>
 
 ### More than 3 lists
