@@ -149,3 +149,35 @@ for count, i in emuerate(L):
 <pre>
 a = [[i*j for j in range(1,n+1)] for i in range(1,n+1)]
 </pre>
+
+## zip
+### Passing n argument
+<pre>
+numbers = [1, 2, 3]
+letters = ["a", "b", "c"]
+
+zipped = zip(numbers, letters)
+</pre>
+
+### Convert to List
+<pre>
+print("list(zip)")
+print(list(zipped))
+</pre>
+
+### Convert to dict
+<pre>
+print("dict(zip(arr1, arr2))")
+print(dict(zip(numbers, letters)))
+</pre>
+
+### Convert to set
+<pre>
+print("set(zip(arr1, arr2))")
+print(set(zip(numbers, letters)))
+</pre>
+
+### More than 3 lists
+<pre>
+print([list(a) for a in zip([1,2,3], [4,5,6], [7,8,9])])
+</pre>
