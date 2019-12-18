@@ -181,3 +181,16 @@ print(set(zip(numbers, letters)))
 <pre>
 print([list(a) for a in zip([1,2,3], [4,5,6], [7,8,9])])
 </pre>
+
+## Map
+### Syntax
+map(function_to_apply, list_of_inputs)
+
+### Sample 
+<pre>
+def fix(x):
+    return x
+result = [42, 239, 365, 50]
+list(map(fix, result))
+>>> [4, 23, 36, 5]
+</pre>
