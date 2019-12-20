@@ -61,6 +61,13 @@ return password.translate(table)
 >>> "hzlsgdadrs"
 </pre>
 
+### Convert String to list unique character
+<pre>
+document = "Todd told Tom to trot to the timber"
+list(set(document))
+>>> [' ', 'T', 'b', 'd', 'e', 'h', 'i', 'l', 'm', 'o', 'r', 't']
+</pre>
+
 ## Number Formatting - "FORMAT".format(number)
 <pre>
 |Number      |Format     |Output     |Description                                   |
