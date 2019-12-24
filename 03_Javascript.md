@@ -26,4 +26,5 @@
 # Constructor/Prototype
 1. Problem with the constructor function: Every object has its own instance of the function
 2. Problem with the prototype: Modifying a property using one object reflects the other object also
+
 => Define all the object-specific properties inside the constructor and all shared properties and methods inside the prototype
