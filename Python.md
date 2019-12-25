@@ -172,20 +172,20 @@ for i in range(len(arr)):
         print(arr[i][j])
 </pre>
 
-<pre>
 #### Append an element to the end of list
+<pre>
 a.append([10, 11, 12])
 print(a)
 </pre>
 
-<pre>
 ##### Extend an element in the list
+<pre>
 a[0].extend([10, 20, 30])
 print(a)
 </pre>
 
-<pre>
 ##### Reserve the order of list
+<pre>
 a[2].reverse()
 print(a)
 </pre>
