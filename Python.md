@@ -153,8 +153,41 @@ for count, i in emuerate(L):
 </pre>
 
 ### Multi-dimension array
+#### Create array
 <pre>
 a = [[i*j for j in range(1,n+1)] for i in range(1,n+1)]
+</pre>
+
+#### Access multi-dimension array
+<pre>
+for arr1 in a:
+    for arr2 in arr1:
+        print(arr1)
+</pre>
+
+#### Access using square brackets
+<pre>
+for i in range(len(arr)):
+    for j in range(i, len(arr[i)):
+        print(arr[i][j])
+</pre>
+
+<pre>
+#### Append an element to the end of list
+a.append([10, 11, 12])
+print(a)
+</pre>
+
+<pre>
+##### Extend an element in the list
+a[0].extend([10, 20, 30])
+print(a)
+</pre>
+
+<pre>
+##### Reserve the order of list
+a[2].reverse()
+print(a)
 </pre>
 
 ## zip
