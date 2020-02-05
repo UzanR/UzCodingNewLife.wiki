@@ -237,3 +237,6 @@ result = [42, 239, 365, 50]
 list(map(fix, result))
 >>> [4, 23, 36, 5]
 </pre>
+
+## Python Generator
+https://www.geeksforgeeks.org/generators-in-python/
