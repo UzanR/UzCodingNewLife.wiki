@@ -240,3 +240,28 @@ list(map(fix, result))
 
 ## Python Generator
 https://www.geeksforgeeks.org/generators-in-python/
+
+## itertools
+### product() - cartesian product, equivalent to a nested for-loop
+<pre>
+product('ABCD', repeat = 2)
+>>> AA AB AC AD BA BB BC BD CA CB CC CD DA DB DC DD
+</pre>
+
+### permutations() - r-length tuples, all possible ordering, no repeated elements
+<pre>
+permutations('ABCD', 2)
+>>> AB AC AD BA BC BD CA CB CD DA DB DC
+</pre>
+
+### combinations() - r-length tuples, in sorted order, no repeated elements
+<pre>
+combinations('ABCD', 2)
+>>> AB AC AD BC BD CD
+</pre>
+
+### combinations_with_replacement() - r-length tuples, in sorted order, with repeated elements
+<pre>
+combinations_with_replacement('ABCD', 2)
+>>> AA AB AC AD BB BC BD CC CD DD
+</pre>
