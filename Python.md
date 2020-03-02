@@ -244,7 +244,11 @@ filter(func, iterable)
 
 ### Sample
 <pre>
-
+scores = [66, 90, 68, 59, 76, 65]
+def is_A_student(score):
+    return score > 75
+over_75 = list(filter(is_A_student, scores))
+>>> [76, 90]
 </pre>
 
 ## Python Generator
