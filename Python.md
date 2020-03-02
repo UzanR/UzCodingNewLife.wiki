@@ -238,6 +238,15 @@ list(map(fix, result))
 >>> [4, 23, 36, 5]
 </pre>
 
+## Filter
+### Syntax
+filter(func, iterable)
+
+### Sample
+<pre>
+
+</pre>
+
 ## Python Generator
 https://www.geeksforgeeks.org/generators-in-python/
 
