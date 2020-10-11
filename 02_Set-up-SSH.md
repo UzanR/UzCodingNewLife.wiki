@@ -10,7 +10,7 @@ $ sc config ssh-agent start=auto
 
 $ sc start ssh-agent
 ### Add SSH private key to the ssh-agent
-$ ssh-add ~./.ssh/id_rsa
+$ ssh-add ~/.ssh/id_rsa
 
 ## Add the SSH key to your GitHub account
 ### Copy the SSH key to clipboard
