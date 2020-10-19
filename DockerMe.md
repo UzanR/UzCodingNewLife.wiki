@@ -37,6 +37,18 @@ docker network connect
 ### detach a network from container
 docker network disconnect
 
+### check docker history
+docker image history
+
+### login, logout docker hub
+docker login
+docker logon
+
+### push image to docker hub
+docker image push
+
+
+
 
 
 
